@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Write privacy policy</title>
+<meta name="description" content="What Open Write keeps, what it sends, and to whom.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#1c1c1e;--soft:#636366;--line:#d8d8dc;--link:#0060c7}
+@media(prefers-color-scheme:dark){:root{--bg:#121214;--ink:#f2f2f4;--soft:#a5a5ab;--line:#3a3a3e;--link:#7ab8ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 4rem}h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}h2{font-size:1.25rem;margin:2.25rem 0 .5rem}
+p,ul{margin:.6rem 0}ul{padding-left:1.25rem}li{margin:.4rem 0}a{color:var(--link)}.soft{color:var(--soft)}
+.icon{width:88px;height:88px;border-radius:20px;border:1px solid var(--line);display:block;margin-bottom:1.25rem}
+.wide{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body><main>
+<h1>Open Write privacy policy</h1>
+<p class="soft">Effective date: 30 December 2026</p>
+<p>Open Write is a notebook app for iPad and iPhone, made by Aleksandr Ishutkin, Israel. Your notebooks are kept on your device and, unless you switch it off, in your own iCloud. The app has no account, no ads and no tracking, and we run no server that receives your notes. Some features send data to other companies, and this page says which, what and when.</p>
+<h2>What is kept on your device</h2>
+<ul><li>Your notebooks, handwriting, photos, scans, imported PDFs and slides, folders, and your questions to the AI with its answers.</li>
+<li>The text that the app reads from your pages so that you can search them.</li>
+<li>Your settings, and your API keys, which are kept in the device’s Keychain.</li></ul>
+<p>If you back up your device with iCloud or a computer, Apple’s backup can include your notebooks.</p>
+<h2>Your iCloud</h2>
+<p>If you are signed in to iCloud with iCloud Drive on, the app also saves a copy to your own private iCloud storage, so that you see your notebooks on your other devices, and they come back after you reinstall the app. You can switch this off in the app’s Settings, under iCloud.</p>
+<p>The copy holds your notebooks with their handwriting, PDFs and pictures, your questions to the AI with its answers, the text read from your pages, typed copies, folders with their instructions, and imported files. It does not hold your API keys or app settings. Apple stores it under its own terms and your iCloud settings. We have no access to it.</p>
+<h2>What is sent, and to whom</h2>
+<div class="wide"><table><thead><tr><th>When</th><th>What is sent</th><th>Who receives it</th></tr></thead><tbody>
+<tr><td>iCloud saving is on</td><td>The copy described above, to your own iCloud</td><td>Apple</td></tr>
+<tr><td>You use an AI feature with your own Claude key</td><td>The content listed in the next section, and your key</td><td>Anthropic</td></tr>
+<tr><td>You use an AI feature with your own Gemini key</td><td>The content listed in the next section, and your key</td><td>Google</td></tr>
+<tr><td>You ask a question by voice</td><td>The recording may be sent to be turned into text. The app deletes its own copy afterwards</td><td>Apple</td></tr>
+<tr><td>You turn on handwriting search</td><td>Technical data: device model, system version, app version, an identifier for this installation, chosen languages, speed and errors. According to Google, this is used for diagnostics and usage analytics. The app reads your handwriting on the device</td><td>Google (ML Kit)</td></tr>
+<tr><td>You download an AI that runs on your device, such as Qwen or Gemma</td><td>A download request, which shows your IP address. That AI then works on the device and sends your notes nowhere</td><td>Hugging Face, or, if that doesn’t work, ModelScope (Alibaba, China)</td></tr>
+<tr><td>You share or export something</td><td>What you chose to share</td><td>Whoever you choose</td></tr>
+</tbody></table></div>
+<p>The companies that receive a request also see your IP address, as with any internet connection.</p>
+<h2>AI features</h2>
+<p>The app supports keys from two AI companies: Anthropic (Claude) and Google (Gemini). Their AI works only after you add your own key. Before anything is sent for the first time, the app asks for your permission and names the company. If you add keys for both, you choose which company does which job, and each receives only what its jobs need. Depending on the feature, the app sends:</p>
+<ul><li><strong>Questions:</strong> your question, the open page or the part you circled, earlier questions and answers in that notebook, text from its other pages, course material, and the names and topics of your other notebooks. To answer, the AI can also open pages from your other notebooks and documents.</li>
+<li><strong>Reading pages:</strong> pictures of pages that have changed, so that you can find them later. You can turn this off in Settings, under AI.</li>
+<li><strong>Finding:</strong> your search request, the names of your notebooks, folders and documents, and text from your pages.</li>
+<li><strong>Organizing and naming:</strong> the names of your notebooks, folders and documents, when you last opened them, and what their pages say.</li>
+<li><strong>Typed copies:</strong> pictures of the pages you choose, and your instructions.</li>
+<li><strong>Voice questions:</strong> if Apple returns more than one possible text, those texts, to choose the right one.</li></ul>
+<p>Each company whose key you use handles the data it receives under your own agreement with it:</p>
+<ul><li><strong>Anthropic</strong> says that it <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-api-data">deletes API inputs and outputs within 30 days</a>, except in cases such as breaches of its rules or legal duties. Its <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a> say that it may not train its models on this content.</li>
+<li><strong>Google</strong> says that with a free Gemini key it may use your content to improve its products, and that <a href="https://ai.google.dev/gemini-api/terms">people may read it</a>. Don’t use a free key for sensitive or personal notes. With a paid key, or if you are in the European Economic Area, Switzerland or the United Kingdom, Google says it does not use your content to improve its products.</li></ul>
+<p>Their privacy policies: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://huggingface.co/privacy">Hugging Face</a>.</p>
+<h2>Camera, photos and microphone</h2>
+<p>The app uses the camera, your photos and the microphone only when you take or add a picture, scan paper, save a picture or ask by voice. You can withdraw each permission in the Settings app of your device.</p>
+<h2>Crash reports</h2>
+<p>If the app closes by itself, it writes a short report on your device: the app version, device model, system version, the last buttons used and where the app stopped. It contains nothing that you wrote. We receive it only if you send it. Apple may also share crash data with us if you allowed that in your device’s settings.</p>
+<h2>What we do with data</h2>
+<p>We use what you send us, such as a crash report or an email, only to fix problems and answer you, and we delete it when it is no longer needed. We do not sell data or use it for advertising.</p>
+<h2>How long data is kept, and how to delete it</h2>
+<ul><li><strong>Notebooks</strong> are kept until you delete them. A deleted notebook stays in the Trash on your device for 30 days, and is removed when the app is next opened after that. Its iCloud copy is removed at the next sync, and only a small marker with a random number stays there.</li>
+<li><strong>Everything on the device</strong> is removed when you delete the app, but the copy in iCloud stays. Switching iCloud saving off also leaves what is already there. To delete that copy, open the Settings app, tap your name, then iCloud, and find Open Write in the storage list. Before you delete the app, remove your API keys, in Settings under AI, because the device can keep Keychain entries after an app is deleted.</li>
+<li><strong>Permission for AI</strong> can be withdrawn at any time by removing your key.</li>
+<li><strong>Data already sent</strong> to Anthropic, Google, Apple, Hugging Face or ModelScope is kept and deleted under their policies. Ask them directly to delete it.</li>
+<li><strong>Anything you sent us</strong> is deleted if you write to us.</li></ul>
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have the right to see, correct or delete personal data about you, to object to its use, and to complain to your data protection authority. Write to us and we will help. We cannot see your notebooks, so we can only act on what you sent us.</p>
+<h2>Adults only</h2>
+<p>Open Write is for people aged 18 or older. It is not meant for children or teenagers, and we do not knowingly collect data from them. If you believe that someone under 18 has sent us data, write to us and we will delete it.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version appears on this page with a new date. If the app starts sending new kinds of data or uses another company, it will tell you and ask first where permission is needed.</p>
+<h2>Contact</h2>
+<p>Aleksandr Ishutkin, <a href="mailto:sashajewishman@gmail.com">sashajewishman@gmail.com</a></p>
+<p><a href="../">Open Write</a></p>
+</main></body>
+</html>
