@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Write with Claude</title>
+<meta name="description" content="How to connect Open Write to Claude, what you can ask, and what to do if something doesn’t work.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#1c1c1e;--soft:#636366;--line:#d8d8dc;--link:#0060c7}
+@media(prefers-color-scheme:dark){:root{--bg:#121214;--ink:#f2f2f4;--soft:#a5a5ab;--line:#3a3a3e;--link:#7ab8ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 4rem}h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}h2{font-size:1.25rem;margin:2.25rem 0 .5rem}
+p,ul,ol{margin:.6rem 0}ul,ol{padding-left:1.25rem}li{margin:.4rem 0}a{color:var(--link)}.soft{color:var(--soft)}
+.icon{width:88px;height:88px;border-radius:20px;border:1px solid var(--line);display:block;margin-bottom:1.25rem}
+.wide{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body><main>
+<img class="icon" src="../icon.png" alt="Open Write icon">
+<h1>Open Write with Claude</h1>
+<p>Open Write is a handwriting notebook for iPad. Connect it to Claude, and you can ask about what you are writing from any chat. Claude sees your open page, finds things in your notebooks, points at mistakes on the page, and keeps your notebooks in order.</p>
+<h2>What you need</h2>
+<ul><li>An iPad with Open Write 1.1 or later. Claude can’t be connected from the iPhone app.</li>
+<li>A Claude account.</li></ul>
+<h2 id="connect">How to connect</h2>
+<ol><li>In Open Write on your iPad, open Settings, tap “Your AI”, then “In your Claude app”, and turn on “Claude can use Open Write”. The app shows a code. It works for ten minutes.</li>
+<li>Copy the code and tap “Open Claude”. Add Open Write there and tap Connect.</li>
+<li>Type in the code and tap Connect. Never give the code to anyone.</li></ol>
+<h2 id="examples">What you can ask</h2>
+<ul><li><strong>“Check.”</strong> Write a solution by hand, then ask this in Claude. It looks at your open page, tells you what is wrong, and marks the place on the page.</li>
+<li><strong>“Where did I write about eigenvalues? Explain it with my own example.”</strong> Claude searches your notebooks, handwriting too, and reads the page it finds.</li>
+<li><strong>“Make a folder for each of my courses and sort my notebooks into them.”</strong> Claude renames and moves them. Undo is in the app.</li>
+<li><strong>“Write a one-page summary of my last lecture and save it in Open Write.”</strong> Claude reads the notes and saves a PDF next to them.</li>
+<li><strong>“Put a ruler in my toolbar and turn off the tabs.”</strong> Claude sets up the app for you.</li></ul>
+<h2 id="tools">What Claude can do</h2>
+<div class="wide"><table><thead><tr><th>Only looks</th><th>Adds or shows something</th><th>Changes something</th></tr></thead><tbody>
+<tr><td>See the open page</td><td>Point at places on the page</td><td>Rename, move and pin</td></tr>
+<tr><td>List notebooks and folders</td><td>Open something in the app</td><td>Add, bookmark and restyle pages</td></tr>
+<tr><td>Search the notebooks</td><td>Make a notebook</td><td>Move notebooks to the trash</td></tr>
+<tr><td>Read pages, look at a page</td><td>Save a typed document</td><td>Set up the app</td></tr>
+<tr><td>See how the app is set up</td><td>Type up a notebook</td><td>Cancel what is waiting</td></tr>
+</tbody></table></div>
+<p>Claude can’t change your handwriting. Notebooks it deletes stay in the trash for 30 days. In Claude’s settings you can choose for each tool whether Claude asks you first.</p>
+<h2 id="closed">When the app is closed</h2>
+<p>Claude can still make, rename, move and save things. The app does it when you next open it. Claude can read and search your notebooks while the app is closed if you keep them in the Open Write cloud. Otherwise it sees the page you had open last, for a day, and the list of your notebooks, for a week. Changing the paper works only while the app is open.</p>
+<h2 id="help">If something doesn’t work</h2>
+<ul><li><strong>The code isn’t accepted.</strong> Tap “New code” in the app and use it within ten minutes. After ten wrong codes, wait ten minutes.</li>
+<li><strong>Claude can’t see the page.</strong> Open the notebook in Open Write, keep the app on the screen, for example next to Claude, and ask again.</li>
+<li><strong>Claude answers without looking.</strong> Check that Open Write is turned on in the chat’s connectors, and say “check my page in Open Write”.</li>
+<li><strong>It says it isn’t connected any more.</strong> Turn on “Claude can use Open Write” in the app’s Settings, under “Your AI”, “In your Claude app”, and connect again with a new code. This is also needed after three months without use.</li>
+<li><strong>“Type up a notebook” fails.</strong> It uses the AI inside Open Write and needs an AI key in the app’s Settings, under “Your AI”, “In your notebook”. Claude can also read a few pages itself and save them as a document.</li>
+<li><strong>Claude misreads your handwriting.</strong> It can make mistakes, so check important answers. Point it to the line it should read again.</li></ul>
+<h2 id="disconnect">How to disconnect</h2>
+<p>Turn off “Claude can use Open Write” in the app’s Settings, under “Your AI”, “In your Claude app”. What our server kept for Claude is deleted. Notebooks in the Open Write cloud stay. You can also remove Open Write in Claude’s settings.</p>
+<h2>Privacy and security</h2>
+<p>What Claude asks for passes through our server, encrypted on the way. The <a href="../privacy/#claude">privacy policy</a> says what is kept and for how long.</p>
+<h2 id="support">Contact</h2>
+<p>For questions, ideas or a security problem, write to <a href="mailto:sashajewishman@gmail.com">sashajewishman@gmail.com</a>. We answer reports about security first.</p>
+<p><a href="../">Open Write</a> · <a href="../privacy/">Privacy policy</a></p>
+<p class="soft">Open Write is made by Aleksandr Ishutkin and is not affiliated with Anthropic. Claude is a trademark of Anthropic.</p>
+</main></body>
+</html>
